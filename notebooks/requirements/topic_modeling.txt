@@ -1,0 +1,4 @@
+# Additional notebook packages; RAPIDS and PyTorch are managed by Colab.
+bertopic @ git+https://github.com/MaartenGr/BERTopic.git@9036123c97aaa9a6cc4bec4a6db1a7caf9209df6
+gensim==4.4.0
+openai

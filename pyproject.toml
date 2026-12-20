@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "topic-modeling"
+version = "0.1.0"
+description = "Topic modeling for French literature using BERTopic and text preprocessing utilities"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Leonardo Baroncelli", email = "leonardo.baroncelli26@gmail.com"}
+]
+keywords = ["topic-modeling", "nlp", "french", "literature", "bertopic", "text-processing"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+dependencies = [
+    "spacy>=3.7.0",
+    "pandas>=2.0.0",
+    "torch>=2.0.0",
+    "tqdm>=4.65.0",
+    "bertopic[datamap]>=0.17.4",
+    "numpy",
+    "scipy",
+    "scikit-learn",
+    "gensim",
+    "openai",
+    "matplotlib",
+    "seaborn",
+    "PyPDF2",
+    "pdf2image",
+    "Pillow",
+
+]
+
+[project.urls]
+Homepage = "https://github.com/elianabergaglio/french_literature_topic_modeling"
+Repository = "https://github.com/elianabergaglio/french_literature_topic_modeling"
+Issues = "https://github.com/elianabergaglio/french_literature_topic_modeling/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["tmlib*"]
+namespaces = false
